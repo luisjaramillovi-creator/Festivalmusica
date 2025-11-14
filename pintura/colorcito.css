@@ -1,0 +1,246 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+.hero {
+    background-color: #000;
+    width: 180%;
+    padding: 180px 0 150px;
+    display: flex;
+    
+}
+
+.hero-content {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1200px;
+
+}
+
+.hero-left img {
+    width: 1200;
+
+}
+
+
+.hero-right img {
+    width: 1200;
+    max-width: 50%;
+}
+
+.hero-right p {
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 15px 0;
+}
+
+h1, h2, h3, h4 {
+    margin: 0;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+p {
+    color: #fff;
+    font-size: 1rem;
+    align-items: center;
+}
+
+header {
+    background-color: #000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    line-height:normal;
+}
+
+#logo h1 span {
+    color: #00b14f;
+}
+
+.mainmenu ul {
+    display: flex;
+    list-style: none;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 10px 40px;
+    background-color: transparent;
+    gap: 20px;
+}
+
+.mainmenu li {
+    color: #ff7a00;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mainmenu li:hover {
+    color: #00b14f;
+}
+
+#Compra {
+    text-align: center;
+    margin: 40px 0;
+}
+
+#Compra a {
+    background-color: #ff7a00;
+    color: #00b14f;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 15px 35px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+#Compra a:hover {
+    background-color: #00b14f;
+    color: #fff;
+}
+
+div > h1 {
+    color: #00b14f;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 2rem;
+}
+
+div > p {
+    text-align: center;
+    width: 80%;
+    margin: 20px auto;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+section{ 
+    background-color: #ff7a00; 
+}
+
+aside h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #fff;
+    margin: 50px 0 30px;
+}
+
+.artistas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 40px;
+}
+
+.artistas article {
+    background-color: #222;
+    border-radius: 10px;
+    width: 120px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.artistas article:hover {
+    transform: scale(1.05);
+}
+
+.artistas img {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.artistas p {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #ff7a00;
+    margin: 10px 0;
+}
+
+div h1:nth-of-type(2) {
+    text-align: center;
+    color: #00b14f;
+    margin: 50px 0 10px;
+    font-size: 1.8rem;
+}
+.metro{
+    display: flex;
+    flex-wrap: wrap;
+}
+.metro img {
+  display: inline-block;
+  width: 650px;
+  height: auto;
+  margin-right: 0px; 
+}
+.civica{
+    width: 100px;
+    height: auto;
+}
+
+
+/* === FOOTER === */
+footer {
+    background-color: #ff7a00;
+    padding: 50px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+
+footer nav h1 {
+    color: #000;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+footer li {
+    color: #fff;
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+footer li:hover {
+    color: #00b14f;
+    cursor: pointer;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* === RESPONSIVO === */
+@media (max-width: 768px) {
+    .mainmenu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .artistas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
